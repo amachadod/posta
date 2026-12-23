@@ -6,7 +6,7 @@ Every morning Posta reads your new email, tells you what needs you, turns real w
 
 Built for anyone with an inbox: account managers, sales, marketing, customer success. Your job is described in a plain-English playbook, and drafts follow a short file describing how you write.
 
-👉 **[See the live demo](https://amachadod.github.io/posta/)**: a fictional account manager's inbox, the briefing Posta builds from it, and what it did with each email.
+👉 **[See the live demo](https://amachadod.github.io/oficio/#posta)**: a fictional account manager's inbox, the briefing Posta builds from it, and what it did with each email.
 
 *Portfolio project by Alberto Machado Domínguez. The people and companies in the examples are fictional.*
 
@@ -168,7 +168,7 @@ Node.js 20+, no dependencies. Gmail API with OAuth 2.0 (PKCE), Claude Messages A
 
 MIT. Gmail, Claude, Linear and Zapier are trademarks of their respective owners. Posta is an independent project and is not affiliated with them.
 
-See how it fits together: [https://amachadod.github.io/ai-front-desk/](https://amachadod.github.io/ai-front-desk/)
+Part of [Oficio](https://amachadod.github.io/oficio/), nine tools that work together.
 
 ---
 Built by Alberto Machado Domínguez · [albertomachdom@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=albertomachdom@gmail.com)
