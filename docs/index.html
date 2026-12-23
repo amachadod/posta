@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-app="posta">
 <head>
 <meta charset="utf-8">
 <script>
@@ -10,27 +10,7 @@ else addEventListener("click", (e) => { const a = e.target.closest?.("a[href]");
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Posta</title>
 <meta name="description" content="Posta reads your inbox every morning, tells you what matters, turns action items into Linear tasks and drafts your replies in Gmail. It never sends anything for you.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: a sorting office. The inbox on the left is the pile, the right side is what Posta did with each letter. A postage-stamp yellow is the single accent. */
-:root{
-  --bg:#eef1f4; --surface:#ffffff; --ink:#15203a; --muted:#5b6576; --line:#dbe0e7; --soft:#f3f5f8;
-  --navy:#1f3a8f; --stamp:#f2b705; --stamp-ink:#3d2c00;
-  --needs:#c2410c; --fyi:#2563eb; --skip:#6b7280; --sus:#b91c1c; --wait:#7c3aed; --ok:#15803d;
-  --f-display:"Young Serif",Georgia,"Times New Roman",serif;
-  --f-body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
-  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
-}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0f141c; --surface:#161d28; --ink:#e6eaf2; --muted:#98a2b3; --line:#273041; --soft:#1c2533;
-  --navy:#9db4ff; --stamp:#f5c542; --stamp-ink:#2b2000;
-  --needs:#fb923c; --fyi:#7aa7ff; --skip:#9ca3af; --sus:#f87171; --wait:#b79cff; --ok:#4ade80; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#0f141c; --surface:#161d28; --ink:#e6eaf2; --muted:#98a2b3; --line:#273041; --soft:#1c2533;
-  --navy:#9db4ff; --stamp:#f5c542; --stamp-ink:#2b2000;
-  --needs:#fb923c; --fyi:#7aa7ff; --skip:#9ca3af; --sus:#f87171; --wait:#b79cff; --ok:#4ade80; color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--f-body);
@@ -144,19 +124,13 @@ iframe{display:block;width:100%;border:0;height:900px;background:#f6f4f1}
 footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
+<link rel="stylesheet" href="https://amachadod.github.io/oficio/assets/demo.css">
 </head>
 <body>
 <div class="wrap">
-  <header class="top">
-    <a class="brand" href="#"><span class="stamp" aria-hidden="true">P</span>Posta</a>
-    <nav class="toplinks" aria-label="Page">
-      <a href="#briefing">Briefing</a><a href="#inbox">Inbox</a><a href="#playbooks">Playbooks</a><a href="#setup">Set up</a>
-      <a href="https://github.com/amachadod/posta">GitHub</a>
-    </nav>
-  </header>
 
   <section class="hero">
-    <h1>Your inbox, <mark>read before you are</mark>.</h1>
+    <h1>Your inbox, read before you are.</h1>
     <div>
       <p>Every morning Posta reads your new email, tells you what needs you, turns real work into tasks in Linear (a task tracker) and drafts your replies in Gmail. It never sends anything for you. Built for anyone with an inbox: account managers, sales, marketing, customer success.</p>
       <div class="byline">Portfolio project by Alberto Machado Domínguez · The inbox below is fictional</div>
@@ -164,10 +138,10 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);display
   </section>
 
   <div class="flow" role="list" aria-label="How Posta works">
-    <div class="step" role="listitem"><span class="n">01 · READ</span><h3>Reads new email</h3><p>Newsletters and promotions are counted and skipped before any AI sees them.</p><span class="tool">Gmail API</span></div>
-    <div class="step" role="listitem"><span class="n">02 · TRIAGE</span><h3>Decides what matters</h3><p>Claude sorts each email using your role's playbook and flags anything suspicious.</p><span class="tool">Claude API</span></div>
-    <div class="step" role="listitem"><span class="n">03 · ACT</span><h3>Tasks and drafts</h3><p>Real work becomes a Linear task. People waiting get a draft reply in your voice.</p><span class="tool">Linear + Gmail drafts</span></div>
-    <div class="step" role="listitem"><span class="n">04 · BRIEF</span><h3>Morning briefing</h3><p>One email to you before work: needs you, waiting on others, worth knowing.</p><span class="tool">GitHub Actions</span></div>
+    <div class="step" role="listitem"><span class="n">01 · Read</span><h3>Reads new email</h3><p>Newsletters and promotions are counted and skipped before any AI sees them.</p><span class="tool">Gmail API</span></div>
+    <div class="step" role="listitem"><span class="n">02 · Triage</span><h3>Decides what matters</h3><p>Claude sorts each email using your role's playbook and flags anything suspicious.</p><span class="tool">Claude API</span></div>
+    <div class="step" role="listitem"><span class="n">03 · Act</span><h3>Tasks and drafts</h3><p>Real work becomes a Linear task. People waiting get a draft reply in your voice.</p><span class="tool">Linear + Gmail drafts</span></div>
+    <div class="step" role="listitem"><span class="n">04 · Brief</span><h3>Morning briefing</h3><p>One email to you before work: needs you, waiting on others, worth knowing.</p><span class="tool">GitHub Actions</span></div>
   </div>
 
   <section class="sec" id="briefing" style="margin-top:0">
